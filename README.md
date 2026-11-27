@@ -1,6 +1,8 @@
 # Hi, I'm Ella 👋
 
-Software Developer & Co-Founder focused on **cloud applications, applied AI, and secure systems**. I build full-stack web apps, REST/MCP integrations, and native software—balancing open-source personal projects with commercial cloud deployments.
+Software Developer. 
+i build cloud applications with applied AI, and secure systems**. 
+I build web apps, REST/MCP integrations, and native software—balancing open-source personal projects with commercial cloud deployments.
 
 ---
 
